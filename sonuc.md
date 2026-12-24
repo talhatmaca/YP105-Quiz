@@ -59,4 +59,42 @@ Prompt deneylerinde geliştirilmiş promptun temel prompta göre daha ayrıntıl
 
 Sonuç olarak yapay zekâ spam tespitinde yararlı bir araçtır ancak yanlış karar verme ihtimali bulunduğundan insan kontrolü önemlidir.
 
-**Not:** Prompt deneylerinde kullanılan spam skorları yapay zekânın metin içeriğine dayalı tahminleridir. Gerçek sistem performansının ölçümü değildir.
+**Not:** Prompt deneylerinde kullanılan spam skorları yapay zekânın metin içeriğine dayalı tahminleridir. Gerçek sistem performansının ölçümü değildir. 
+
+## 8. Üçüncü E-posta Deneyi
+
+Üçüncü deneyde üniversitenin kütüphanesi hakkında bilgilendirme yapan bir e-posta değerlendirilmiştir.
+
+### Temel Prompt Sonucu
+
+E-posta normal olarak değerlendirilmiştir. Üniversite kütüphanesi hakkında bilgilendirme yaptığı ve şüpheli ifadeler içermediği belirtilmiştir.
+
+### Geliştirilmiş Prompt Sonucu
+
+| Özellik | Sonuç |
+|---|---|
+| Tahmini spam skoru | %5 |
+| Sistem kararı | Gelen kutusunda bırak |
+| Değerlendirme | Normal e-posta |
+
+### Değerlendirme
+
+Her iki prompt da üçüncü e-postayı normal olarak değerlendirmiştir. Geliştirilmiş prompt ayrıca spam skoru ve karar gerekçesi sunmuştur.
+
+## 9. Üç E-postanın Genel Karşılaştırması
+
+| E-posta | Temel Prompt | Geliştirilmiş Prompt |
+|---|---|---|
+| E-posta 1 – Ödül mesajı | Spam | %95 – Doğrudan spam |
+| E-posta 2 – Ders duyurusu | Normal | %5 – Gelen kutusunda bırak |
+| E-posta 3 – Kütüphane duyurusu | Normal | %5 – Gelen kutusunda bırak | 
+       
+## 10. Deneylerin Genel Sonucu
+
+Üç e-posta üzerinde yapılan deneylerde temel ve geliştirilmiş promptların aynı sınıflandırma sonuçlarına ulaştığı görülmüştür.
+
+Geliştirilmiş prompt, temel prompttan farklı olarak sayısal spam skoru, karar eşikleri ve yanlış sınıflandırma ihtimali hakkında ayrıntılı bilgi sağlamıştır.
+
+Bu deney, promptun daha açık ve ayrıntılı hazırlanmasının yapay zekâdan alınan sonuçların açıklanabilirliğini artırdığını göstermiştir.
+
+Not: Spam skorları gerçek bir sınıflandırma modelinin ölçümü değil, yapay zekânın metin içeriğine dayalı tahminleridir.
